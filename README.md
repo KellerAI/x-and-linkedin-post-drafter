@@ -16,7 +16,7 @@ Agent: X (214/280):
 
 Illustrative transcript, not a recorded run. A recorded demo replaces it before the first release.
 
-Drafts X and LinkedIn posts and replies in your own voice from a short voice card, with a claim check and a character count on every draft. Portable Agent Plugins 1.0 package for Hermes Agent and for OpenAI Codex and the ChatGPT desktop app: one `plugin.json` and 3 skills.
+Drafts X and LinkedIn posts and replies in your own voice from a short voice card, with a claim check and a character count on every draft. Portable Agent Plugins 1.0 package for Hermes Agent and for OpenAI Codex and the ChatGPT desktop app: a root `plugin.json` and 3 skills.
 
 ## Install
 
@@ -67,6 +67,13 @@ Tested on 2026-11-26 with Hermes Agent 0.22.0 and Codex 0.166.0: pinned install,
 - Companion to KellerAI's Hook Desk plugin for studying why a post's opening works: https://github.com/KellerAI/hermes-plugins/tree/main/hook-desk
 - Model calls are your host's own; the plugin adds none.
 - Skills only: no tools, hooks, MCP servers, scripts, compiled binaries, stored credentials or telemetry.
+
+## Privacy, Support, and Claude Directory
+
+In compliance with Section 1.E of the Anthropic Software Directory Policy, this skills-only plugin runs locally inside your assistant, makes zero network calls to KellerAI servers, and collects zero conversation or prompt data.
+
+- [Support](https://kellerai.io/contact)
+- [Privacy Policy](https://kellerai.io/privacy)
 
 ## Honest limits
 

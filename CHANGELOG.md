@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added the Claude Directory manifest and icon, plus privacy and support information in the README.
+
 ## 0.1.0 (2026-11-26)
 
 - First release: portable Agent Plugins 1.0 package with the `draft-post`, `get-started`, `voice-card` skills.
