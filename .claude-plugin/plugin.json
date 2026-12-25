@@ -1,0 +1,20 @@
+{
+  "name": "x-and-linkedin-post-drafter",
+  "version": "0.1.0",
+  "description": "Draft, hook-test, and lint original X and LinkedIn posts and comments with zero AI tells.",
+  "author": {
+    "name": "Keller AI, Inc."
+  },
+  "homepage": "https://github.com/KellerAI/x-and-linkedin-post-drafter",
+  "repository": "https://github.com/KellerAI/x-and-linkedin-post-drafter",
+  "privacyPolicyUrl": "https://kellerai.io/privacy",
+  "supportUrl": "https://kellerai.io/contact",
+  "license": "Apache-2.0",
+  "keywords": [
+    "linkedin",
+    "x",
+    "social-copy",
+    "writing",
+    "skills"
+  ]
+}
